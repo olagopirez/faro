@@ -9,7 +9,8 @@ URGENTE = {"id": "urgente", "nombre": "U", "color": "#FF4000", "efecto": "parpad
 def pasar(motor, segundos):
     """Avanza el reloj del motor sin dormir (el hilo de fondo usa el mismo lock)."""
     with motor.lock:
-        ahora = motor.inicio + segundos
+        # el margen evita que el redondeo de punto flotante deje la resta apenas por debajo
+        ahora = motor.inicio + segundos + 0.001
         motor._revisar_timers(ahora)
     return ahora
 
