@@ -1,0 +1,32 @@
+{
+  "hardware": {
+    "num_leds": 60,
+    "gpio": 18,
+    "orden_color": "GRB",
+    "brillo_max": 0.6
+  },
+  "acciones": [
+    {
+      "id": "gente",
+      "nombre": "Hay gente en recepción",
+      "color": "#00C060",
+      "efecto": "respirar",
+      "brillo": 0.5,
+      "velocidad": 0.3,
+      "apagar_en_min": 10,
+      "escalar_a": "urgente",
+      "escalar_en_min": 3
+    },
+    {
+      "id": "urgente",
+      "nombre": "Urgente",
+      "color": "#FF4000",
+      "efecto": "parpadeo",
+      "brillo": 0.8,
+      "velocidad": 0.5,
+      "apagar_en_min": 5,
+      "escalar_a": null,
+      "escalar_en_min": 0
+    }
+  ]
+}
