@@ -73,3 +73,15 @@ server/.venv/bin/pytest server/tests
 The bill of materials, the wiring and the installation steps are in [`docs/faro.md`](docs/faro.md). In short: a Raspberry Pi Zero 2 W, a 5 V addressable LED strip with its power supply, and the strip's data line on GPIO18.
 
 To install, copy the files in `server/` (`app.py`, `leds.py`, `config.json`, `prueba.py` and the `static/` folder) to `/opt/faro` on the Raspberry Pi and register the service as described in section 6.6 of the document.
+
+## Contributing
+
+Issues and pull requests are welcome, in English or Spanish. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Security
+
+Faro has no authentication by design and is meant for a trusted local network: do not expose it to the internet. See [SECURITY.md](SECURITY.md) for the threat model and how to report a vulnerability.
+
+## License
+
+[MIT](LICENSE)
