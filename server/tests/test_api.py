@@ -39,7 +39,7 @@ def test_put_guarda_en_archivo(cliente):
     assert cliente.put("/api/acciones", json=nuevas).status_code == 200
     guardado = json.loads(_archivo(cliente))
     assert guardado["acciones"] == nuevas
-    assert guardado["hardware"]["num_leds"] == 60
+    assert guardado["hardware"]["num_leds"] == 10
 
 
 def _mut(**cambios):

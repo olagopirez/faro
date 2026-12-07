@@ -1,6 +1,6 @@
 {
   "hardware": {
-    "num_leds": 60,
+    "num_leds": 10,
     "gpio": 18,
     "orden_color": "GRB",
     "brillo_max": 0.6
